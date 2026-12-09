@@ -1,0 +1,14 @@
+﻿title: Pruebas
+---
+<<set_bg ControladordeEscenas "Auditorio2">>
+<<set_sprite_visible ControladordeSprites false>>
+NPC: Estas son pruebas
+<<anim_trigger ControladordeSprites "seSacude">>
+<<set_sprite_visible ControladordeSprites true>>
+Espero y sean de tu agrado.
+Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece of classical Latin literature from 45 BC, making it over 2000 years old
+->¡Qué bien!
+    NPC: Sipis
+->Blej
+    NPC: Grosero
+===
